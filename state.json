@@ -40,7 +40,7 @@
      "p": "219.95"
     }
    },
-   "checked": "2026-11-29T11:35:06.710310+00:00",
+   "checked": "2026-11-29T12:31:31.759242+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -339,7 +339,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-11-29T11:35:08.172876+00:00",
+   "checked": "2026-11-29T12:31:33.019843+00:00",
    "status": "OK — watching 58 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -798,7 +798,7 @@
      "p": "99.99"
     }
    },
-   "checked": "2026-11-29T11:35:09.789779+00:00",
+   "checked": "2026-11-29T12:31:34.485338+00:00",
    "status": "OK — watching 110 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1005,7 +1005,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-11-29T11:35:16.484730+00:00",
+   "checked": "2026-11-29T12:31:40.901018+00:00",
    "status": "OK — watching 7 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1510,10 +1510,26 @@
     "46727917895857": {
      "a": false,
      "p": "1429.99"
+    },
+    "48252518760625": {
+     "a": true,
+     "p": "21.99"
+    },
+    "48252518793393": {
+     "a": true,
+     "p": "119.99"
+    },
+    "48252585345201": {
+     "a": true,
+     "p": "21.99"
+    },
+    "48252585377969": {
+     "a": true,
+     "p": "119.99"
     }
    },
-   "checked": "2026-11-29T11:35:24.597684+00:00",
-   "status": "OK — watching 53 sealed Pokémon products"
+   "checked": "2026-11-29T12:31:48.851292+00:00",
+   "status": "OK — watching 55 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1631,7 +1647,7 @@
      "p": "99.99"
     }
    },
-   "checked": "2026-11-29T11:35:31.161987+00:00",
+   "checked": "2026-11-29T12:31:55.132429+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   }
  },
@@ -2349,6 +2365,38 @@
    "where": "Top Shelf Collection",
    "link": "https://topshelfco.ca/products/re-ment-pokemon-neon-party-blind-box",
    "time": "2026-11-29T10:40:15.938121+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon RE-Ment Gemstone Collection Vol. 3 Blind Box (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-gemstone-collection-vol-3-blind-box",
+   "time": "2026-11-29T12:31:57.648504+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon RE-Ment Gemstone Collection Vol. 3 Blind Box (Display (6 Boxes))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-gemstone-collection-vol-3-blind-box",
+   "time": "2026-11-29T12:31:58.721139+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Re-Ment Circular Collection Blind Box (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-circular-collection-blind-box",
+   "time": "2026-11-29T12:31:59.818091+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Re-Ment Circular Collection Blind Box (Display (6 Boxes))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-circular-collection-blind-box",
+   "time": "2026-11-29T12:32:00.905730+00:00"
   }
  ],
  "news_seen": [],
@@ -2365,6 +2413,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-11-29T11:35:32.554937+00:00",
+ "last_news_check": "2026-11-29T12:31:56.527211+00:00",
  "welcomed": true
 }
