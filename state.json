@@ -40,7 +40,7 @@
      "p": "219.95"
     }
    },
-   "checked": "2026-11-30T11:42:54.352459+00:00",
+   "checked": "2026-11-30T12:44:05.991396+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -339,7 +339,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-11-30T11:42:55.654134+00:00",
+   "checked": "2026-11-30T12:44:07.386458+00:00",
    "status": "OK — watching 58 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -798,7 +798,7 @@
      "p": "99.99"
     }
    },
-   "checked": "2026-11-30T11:42:57.107272+00:00",
+   "checked": "2026-11-30T12:44:08.898938+00:00",
    "status": "OK — watching 110 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1005,7 +1005,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-11-30T11:43:03.841490+00:00",
+   "checked": "2026-11-30T12:44:15.432363+00:00",
    "status": "OK — watching 7 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1409,11 +1409,11 @@
     },
     "47685851185329": {
      "a": false,
-     "p": "399.99"
+     "p": "499.99"
     },
     "47685851218097": {
-     "a": false,
-     "p": "399.99"
+     "a": true,
+     "p": "499.99"
     },
     "47685851250865": {
      "a": true,
@@ -1497,7 +1497,7 @@
     },
     "46727917797553": {
      "a": true,
-     "p": "199.99"
+     "p": "249.99"
     },
     "46727917830321": {
      "a": true,
@@ -1528,7 +1528,7 @@
      "p": "119.99"
     }
    },
-   "checked": "2026-11-30T11:43:12.296718+00:00",
+   "checked": "2026-11-30T12:44:23.087477+00:00",
    "status": "OK — watching 55 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1647,7 +1647,7 @@
      "p": "99.99"
     }
    },
-   "checked": "2026-11-30T11:43:17.991253+00:00",
+   "checked": "2026-11-30T12:44:29.645482+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   }
  },
@@ -2397,6 +2397,14 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-circular-collection-blind-box",
    "time": "2026-11-29T12:32:00.905730+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokémon 30th Celebration Day/Night Ultra-Premium Collection Box/Case (Day (Espeon))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-30th-celebration-day-night-ultra-premium-collection-box-case",
+   "time": "2026-11-30T12:44:32.656418+00:00"
   }
  ],
  "news_seen": [],
@@ -2413,6 +2421,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-11-30T11:43:19.383832+00:00",
+ "last_news_check": "2026-11-30T12:44:31.663362+00:00",
  "welcomed": true
 }
