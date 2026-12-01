@@ -40,7 +40,7 @@
      "p": "219.95"
     }
    },
-   "checked": "2026-12-01T20:43:38.030656+00:00",
+   "checked": "2026-12-01T22:23:19.343934+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -339,7 +339,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-12-01T20:43:39.419738+00:00",
+   "checked": "2026-12-01T22:23:20.915225+00:00",
    "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -796,10 +796,14 @@
     "47653468438682": {
      "a": true,
      "p": "99.99"
+    },
+    "49240164663450": {
+     "a": true,
+     "p": "22.99"
     }
    },
-   "checked": "2026-12-01T20:43:40.937338+00:00",
-   "status": "OK — watching 109 sealed Pokémon products"
+   "checked": "2026-12-01T22:23:22.738993+00:00",
+   "status": "OK — watching 110 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
    "initialized": true,
@@ -1005,7 +1009,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-12-01T20:43:48.014926+00:00",
+   "checked": "2026-12-01T22:23:29.686539+00:00",
    "status": "OK — watching 7 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1528,7 +1532,7 @@
      "p": "119.99"
     }
    },
-   "checked": "2026-12-01T20:43:56.392090+00:00",
+   "checked": "2026-12-01T22:23:37.895032+00:00",
    "status": "OK — watching 55 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1647,7 +1651,7 @@
      "p": "99.99"
     }
    },
-   "checked": "2026-12-01T20:44:02.799114+00:00",
+   "checked": "2026-12-01T22:23:45.081835+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   }
  },
@@ -2413,6 +2417,14 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-delta-reign-build-battle-box-case",
    "time": "2026-12-01T16:33:32.923912+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - 2026 - 30th Celebration  - Booster Pack",
+   "where": "Cardboard Memories",
+   "link": "https://www.cardboardmemories.ca/products/pokemon-2026-30th-celebration-booster-pack",
+   "time": "2026-12-01T22:23:47.656018+00:00"
   }
  ],
  "news_seen": [],
@@ -2429,6 +2441,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-01T20:44:04.248369+00:00",
+ "last_news_check": "2026-12-01T22:23:46.681247+00:00",
  "welcomed": true
 }
