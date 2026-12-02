@@ -40,7 +40,7 @@
      "p": "219.95"
     }
    },
-   "checked": "2026-12-02T21:41:54.595268+00:00",
+   "checked": "2026-12-02T23:37:45.114241+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -339,7 +339,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-12-02T21:41:55.956695+00:00",
+   "checked": "2026-12-02T23:37:46.375990+00:00",
    "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -802,7 +802,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-12-02T21:41:57.402290+00:00",
+   "checked": "2026-12-02T23:37:47.755718+00:00",
    "status": "OK — watching 109 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1009,7 +1009,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-12-02T21:42:03.954349+00:00",
+   "checked": "2026-12-02T23:37:54.670251+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1096,7 +1096,7 @@
      "p": "169.99"
     },
     "47686806536369": {
-     "a": false,
+     "a": true,
      "p": "1699.99"
     },
     "47846049743025": {
@@ -1530,10 +1530,42 @@
     "48252585377969": {
      "a": true,
      "p": "119.99"
+    },
+    "45665741177009": {
+     "a": false,
+     "p": "7.99"
+    },
+    "45665741144241": {
+     "a": true,
+     "p": "209.99"
+    },
+    "46060555993265": {
+     "a": true,
+     "p": "239.99"
+    },
+    "46060556026033": {
+     "a": false,
+     "p": "8.99"
+    },
+    "46060563857585": {
+     "a": true,
+     "p": "249.99"
+    },
+    "46060563890353": {
+     "a": false,
+     "p": "9.99"
+    },
+    "48310473392305": {
+     "a": true,
+     "p": "6.49"
+    },
+    "48310473359537": {
+     "a": true,
+     "p": "174.99"
     }
    },
-   "checked": "2026-12-02T21:42:11.929390+00:00",
-   "status": "OK — watching 55 sealed Pokémon products"
+   "checked": "2026-12-02T23:38:02.763642+00:00",
+   "status": "OK — watching 58 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1651,7 +1683,7 @@
      "p": "99.99"
     }
    },
-   "checked": "2026-12-02T21:42:18.527223+00:00",
+   "checked": "2026-12-02T23:38:09.130413+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   }
  },
@@ -2425,6 +2457,54 @@
    "where": "Cardboard Memories",
    "link": "https://www.cardboardmemories.ca/products/pokemon-2026-30th-celebration-booster-pack",
    "time": "2026-12-01T22:23:47.656018+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Battle Partners (SV9) Japanese Booster Pack/Box (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-battle-partners-japanese-booster-sv9-pack-box",
+   "time": "2026-12-02T23:38:11.356085+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Clay Burst (SV2D) Japanese Booster Pack/Box (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-clay-burst-japanese-booster-sv2d-pack-box",
+   "time": "2026-12-02T23:38:12.238899+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Snow Hazard (SV2P) Japanese Booster Pack/Box (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-snow-hazard-japanese-booster-sv2p-pack-box",
+   "time": "2026-12-02T23:38:13.119068+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Abyss Eye (M5) Japanese Booster Pack/Box (Pack)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-abyss-eye-m5-japanese-booster-pack-box",
+   "time": "2026-12-02T23:38:14.002855+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Abyss Eye (M5) Japanese Booster Pack/Box (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-abyss-eye-m5-japanese-booster-pack-box",
+   "time": "2026-12-02T23:38:14.899407+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon 30th Celebration Elite Trainer Box (Sealed Case (10 Boxes))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-30th-celebration-elite-trainer-box",
+   "time": "2026-12-02T23:38:15.786569+00:00"
   }
  ],
  "news_seen": [],
@@ -2441,6 +2521,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-02T21:42:19.833649+00:00",
+ "last_news_check": "2026-12-02T23:38:10.469583+00:00",
  "welcomed": true
 }
