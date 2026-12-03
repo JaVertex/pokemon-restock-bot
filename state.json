@@ -40,7 +40,7 @@
      "p": "219.95"
     }
    },
-   "checked": "2026-12-03T18:33:55.651657+00:00",
+   "checked": "2026-12-03T20:41:50.778232+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -343,8 +343,8 @@
      "p": "299.99"
     }
    },
-   "checked": "2026-12-03T18:33:57.006930+00:00",
-   "status": "OK — watching 58 sealed Pokémon products"
+   "checked": "2026-12-03T20:41:52.246820+00:00",
+   "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -834,7 +834,7 @@
      "p": "54.99"
     }
    },
-   "checked": "2026-12-03T18:33:58.350693+00:00",
+   "checked": "2026-12-03T20:41:53.976530+00:00",
    "status": "OK — watching 116 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1041,7 +1041,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-12-03T18:34:04.853789+00:00",
+   "checked": "2026-12-03T20:42:01.079955+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1120,7 +1120,7 @@
      "p": "199.99"
     },
     "44873608003761": {
-     "a": false,
+     "a": true,
      "p": "1949.99"
     },
     "47686806503601": {
@@ -1444,7 +1444,7 @@
      "p": "259.99"
     },
     "47685851185329": {
-     "a": false,
+     "a": true,
      "p": "499.99"
     },
     "47685851218097": {
@@ -1452,7 +1452,7 @@
      "p": "499.99"
     },
     "47685851250865": {
-     "a": false,
+     "a": true,
      "p": "2399.99"
     },
     "47685924421809": {
@@ -1596,7 +1596,7 @@
      "p": "174.99"
     }
    },
-   "checked": "2026-12-03T18:34:13.585001+00:00",
+   "checked": "2026-12-03T20:42:10.285857+00:00",
    "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1715,7 +1715,7 @@
      "p": "99.99"
     }
    },
-   "checked": "2026-12-03T18:34:20.204281+00:00",
+   "checked": "2026-12-03T20:42:17.103248+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   }
  },
@@ -2609,6 +2609,30 @@
    "where": "Cardboard Memories",
    "link": "https://www.cardboardmemories.ca/products/pokemon-2026-30th-celebration-ex-sylveon-tin",
    "time": "2026-12-03T16:31:19.257938+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokémon 30th Celebration Day/Night Ultra-Premium Collection Box/Case (Night (Umbreon))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-30th-celebration-day-night-ultra-premium-collection-box-case",
+   "time": "2026-12-03T20:42:19.657411+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokémon 30th Celebration Day/Night Ultra-Premium Collection Box/Case (Sealed Case (2 Of Each Box))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-30th-celebration-day-night-ultra-premium-collection-box-case",
+   "time": "2026-12-03T20:42:20.824305+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Prismatic Evolutions Elite Trainer Box/Case SALE! (Sealed Case (10 Boxes))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-prismatic-evolutions-elite-trainer-box-case",
+   "time": "2026-12-03T20:42:21.909100+00:00"
   }
  ],
  "news_seen": [],
@@ -2625,6 +2649,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-03T18:34:21.495386+00:00",
+ "last_news_check": "2026-12-03T20:42:18.603714+00:00",
  "welcomed": true
 }
