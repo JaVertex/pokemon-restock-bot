@@ -40,7 +40,7 @@
      "p": "219.95"
     }
    },
-   "checked": "2026-12-03T20:41:50.778232+00:00",
+   "checked": "2026-12-03T22:23:14.723364+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -341,10 +341,22 @@
     "67642366951604": {
      "a": true,
      "p": "299.99"
+    },
+    "44382449270964": {
+     "a": true,
+     "p": "39.99"
+    },
+    "44382449303732": {
+     "a": true,
+     "p": "39.99"
+    },
+    "44382449336500": {
+     "a": true,
+     "p": "39.99"
     }
    },
-   "checked": "2026-12-03T20:41:52.246820+00:00",
-   "status": "OK — watching 57 sealed Pokémon products"
+   "checked": "2026-12-03T22:23:16.305092+00:00",
+   "status": "OK — watching 59 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -834,7 +846,7 @@
      "p": "54.99"
     }
    },
-   "checked": "2026-12-03T20:41:53.976530+00:00",
+   "checked": "2026-12-03T22:23:17.882463+00:00",
    "status": "OK — watching 116 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1041,7 +1053,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-12-03T20:42:01.079955+00:00",
+   "checked": "2026-12-03T22:23:24.739406+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1596,7 +1608,7 @@
      "p": "174.99"
     }
    },
-   "checked": "2026-12-03T20:42:10.285857+00:00",
+   "checked": "2026-12-03T22:23:31.558421+00:00",
    "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1715,7 +1727,7 @@
      "p": "99.99"
     }
    },
-   "checked": "2026-12-03T20:42:17.103248+00:00",
+   "checked": "2026-12-03T22:23:38.094839+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   }
  },
@@ -2633,6 +2645,30 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-prismatic-evolutions-elite-trainer-box-case",
    "time": "2026-12-03T20:42:21.909100+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Mega Forces Tin (PRE-ORDER FOR 12/04/2026) (Mega Dragonite EX)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-mega-forces-tin",
+   "time": "2026-12-03T22:23:40.397878+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Mega Forces Tin (PRE-ORDER FOR 12/04/2026) (Mega Darkrai EX)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-mega-forces-tin",
+   "time": "2026-12-03T22:23:41.320191+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Mega Forces Tin (PRE-ORDER FOR 12/04/2026) (Mega Zeraora EX)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-mega-forces-tin",
+   "time": "2026-12-03T22:23:42.444159+00:00"
   }
  ],
  "news_seen": [],
@@ -2649,6 +2685,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-03T20:42:18.603714+00:00",
+ "last_news_check": "2026-12-03T22:23:39.489265+00:00",
  "welcomed": true
 }
