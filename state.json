@@ -38,10 +38,14 @@
     "72330550837386": {
      "a": false,
      "p": "219.95"
+    },
+    "72485512642698": {
+     "a": true,
+     "p": "94.95"
     }
    },
-   "checked": "2026-12-04T21:12:00.368245+00:00",
-   "status": "OK — watching 5 sealed Pokémon products"
+   "checked": "2026-12-04T22:07:47.096423+00:00",
+   "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
    "initialized": true,
@@ -355,7 +359,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-04T21:12:01.860516+00:00",
+   "checked": "2026-12-04T22:07:48.620712+00:00",
    "status": "OK — watching 58 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -846,7 +850,7 @@
      "p": "54.99"
     }
    },
-   "checked": "2026-12-04T21:12:03.565028+00:00",
+   "checked": "2026-12-04T22:07:50.115247+00:00",
    "status": "OK — watching 116 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1053,7 +1057,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-12-04T21:12:10.504282+00:00",
+   "checked": "2026-12-04T22:07:56.998866+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1608,7 +1612,7 @@
      "p": "174.99"
     }
    },
-   "checked": "2026-12-04T21:12:18.907690+00:00",
+   "checked": "2026-12-04T22:08:04.771317+00:00",
    "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1747,7 +1751,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-04T21:12:25.815475+00:00",
+   "checked": "2026-12-04T22:08:11.526664+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -2737,6 +2741,14 @@
    "where": "Got Item Games",
    "link": "https://gotitemgames.ca/products/pokemon-sv10-5-unova-heavy-hitters-premium-collection",
    "time": "2026-12-04T18:00:27.686548+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Aura Seeker Japanese Booster Box",
+   "where": "Hobbiesville (Toronto & Ottawa)",
+   "link": "https://hobbiesville.com/products/pokemon-aura-seeker-japanese-booster-box",
+   "time": "2026-12-04T22:08:13.977531+00:00"
   }
  ],
  "news_seen": [],
@@ -2753,6 +2765,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-04T21:12:27.256653+00:00",
+ "last_news_check": "2026-12-04T22:08:12.979062+00:00",
  "welcomed": true
 }
