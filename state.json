@@ -40,7 +40,7 @@
      "p": "219.95"
     }
    },
-   "checked": "2026-12-04T02:41:54.066385+00:00",
+   "checked": "2026-12-04T04:01:33.116082+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -355,7 +355,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-04T02:41:55.471366+00:00",
+   "checked": "2026-12-04T04:01:34.499651+00:00",
    "status": "OK — watching 59 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -846,7 +846,7 @@
      "p": "54.99"
     }
    },
-   "checked": "2026-12-04T02:41:56.980596+00:00",
+   "checked": "2026-12-04T04:01:35.895103+00:00",
    "status": "OK — watching 116 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1053,7 +1053,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-12-04T02:42:03.903351+00:00",
+   "checked": "2026-12-04T04:01:43.128712+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1480,7 +1480,7 @@
      "p": "419.99"
     },
     "47880310161585": {
-     "a": false,
+     "a": true,
      "p": "7.99"
     },
     "47880310194353": {
@@ -1608,7 +1608,7 @@
      "p": "174.99"
     }
    },
-   "checked": "2026-12-04T02:42:12.385490+00:00",
+   "checked": "2026-12-04T04:01:51.174117+00:00",
    "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1727,7 +1727,7 @@
      "p": "99.99"
     }
    },
-   "checked": "2026-12-04T02:42:18.841045+00:00",
+   "checked": "2026-12-04T04:01:57.635665+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   }
  },
@@ -2669,6 +2669,14 @@
    "where": "Top Shelf Collection",
    "link": "https://topshelfco.ca/products/pokemon-mega-forces-tin",
    "time": "2026-12-03T22:23:42.444159+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokémon Delta Reign Booster Box/Case (Booster / Pack)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-delta-reign-booster-box-case",
+   "time": "2026-12-04T04:01:59.888392+00:00"
   }
  ],
  "news_seen": [],
@@ -2685,6 +2693,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-04T02:42:20.389866+00:00",
+ "last_news_check": "2026-12-04T04:01:58.963113+00:00",
  "welcomed": true
 }
