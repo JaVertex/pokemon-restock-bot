@@ -44,7 +44,7 @@
      "p": "84.95"
     }
    },
-   "checked": "2026-12-05T06:42:36.674936+00:00",
+   "checked": "2026-12-05T08:00:03.658032+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -359,7 +359,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-05T06:42:38.000819+00:00",
+   "checked": "2026-12-05T08:00:04.986603+00:00",
    "status": "OK — watching 59 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -850,7 +850,7 @@
      "p": "54.99"
     }
    },
-   "checked": "2026-12-05T06:42:39.305762+00:00",
+   "checked": "2026-12-05T08:00:06.350030+00:00",
    "status": "OK — watching 116 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1018,7 +1018,7 @@
     },
     "68065890271462": {
      "a": false,
-     "p": "4.25"
+     "p": "4.20"
     },
     "68065890304230": {
      "a": false,
@@ -1030,7 +1030,7 @@
     },
     "68065890369766": {
      "a": false,
-     "p": "2.15"
+     "p": "2.10"
     },
     "68065890402534": {
      "a": false,
@@ -1057,7 +1057,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-12-05T06:42:46.167779+00:00",
+   "checked": "2026-12-05T08:00:12.804673+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1612,8 +1612,8 @@
      "p": "174.99"
     }
    },
-   "checked": "2026-12-05T06:42:54.079675+00:00",
-   "status": "OK — watching 54 sealed Pokémon products"
+   "checked": "2026-12-05T08:00:19.949238+00:00",
+   "status": "OK — watching 48 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1751,7 +1751,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-05T06:43:00.521590+00:00",
+   "checked": "2026-12-05T08:00:26.217043+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -2789,6 +2789,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-05T06:43:01.849940+00:00",
+ "last_news_check": "2026-12-05T08:00:27.545921+00:00",
  "welcomed": true
 }
