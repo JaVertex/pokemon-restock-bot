@@ -44,7 +44,7 @@
      "p": "84.95"
     }
    },
-   "checked": "2026-12-05T23:06:47.866981+00:00",
+   "checked": "2026-12-05T23:51:06.821018+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -359,8 +359,8 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-05T23:06:49.274553+00:00",
-   "status": "OK — watching 58 sealed Pokémon products"
+   "checked": "2026-12-05T23:51:08.248171+00:00",
+   "status": "OK — watching 59 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -850,7 +850,7 @@
      "p": "54.99"
     }
    },
-   "checked": "2026-12-05T23:06:51.065418+00:00",
+   "checked": "2026-12-05T23:51:09.899750+00:00",
    "status": "OK — watching 115 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1057,7 +1057,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-12-05T23:06:58.099365+00:00",
+   "checked": "2026-12-05T23:51:16.572824+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1610,10 +1610,18 @@
     "48310473359537": {
      "a": true,
      "p": "174.99"
+    },
+    "46208170623153": {
+     "a": false,
+     "p": "5.99"
+    },
+    "46208170590385": {
+     "a": true,
+     "p": "159.99"
     }
    },
-   "checked": "2026-12-05T23:07:06.891287+00:00",
-   "status": "OK — watching 39 sealed Pokémon products"
+   "checked": "2026-12-05T23:51:24.369426+00:00",
+   "status": "OK — watching 35 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1751,7 +1759,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-05T23:07:14.092468+00:00",
+   "checked": "2026-12-05T23:51:31.540938+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -2773,6 +2781,14 @@
    "where": "Top Shelf Collection",
    "link": "https://topshelfco.ca/products/pokemon-30th-celebration-ultra-premium-collection",
    "time": "2026-12-05T01:20:50.665979+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Mega Symphonia (M1S) Japanese Booster Pack/Box (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-mega-symphonia-japanese-booster-m1s-pack-box",
+   "time": "2026-12-05T23:51:34.083161+00:00"
   }
  ],
  "news_seen": [],
@@ -2789,6 +2805,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-05T23:07:15.677963+00:00",
+ "last_news_check": "2026-12-05T23:51:33.091304+00:00",
  "welcomed": true
 }
