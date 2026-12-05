@@ -44,7 +44,7 @@
      "p": "94.95"
     }
    },
-   "checked": "2026-12-04T23:57:54.579192+00:00",
+   "checked": "2026-12-05T01:20:22.772251+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -303,8 +303,8 @@
      "p": "7.99"
     },
     "67606773498036": {
-     "a": false,
-     "p": "449.99"
+     "a": true,
+     "p": "474.99"
     },
     "67606773530804": {
      "a": false,
@@ -359,8 +359,8 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-04T23:57:55.898274+00:00",
-   "status": "OK — watching 58 sealed Pokémon products"
+   "checked": "2026-12-05T01:20:24.156672+00:00",
+   "status": "OK — watching 59 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -850,7 +850,7 @@
      "p": "54.99"
     }
    },
-   "checked": "2026-12-04T23:57:57.308104+00:00",
+   "checked": "2026-12-05T01:20:25.676905+00:00",
    "status": "OK — watching 116 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1057,7 +1057,7 @@
      "p": "0.05"
     }
    },
-   "checked": "2026-12-04T23:58:04.171695+00:00",
+   "checked": "2026-12-05T01:20:32.746052+00:00",
    "status": "OK — watching 2 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1612,8 +1612,8 @@
      "p": "174.99"
     }
    },
-   "checked": "2026-12-04T23:58:12.064698+00:00",
-   "status": "OK — watching 57 sealed Pokémon products"
+   "checked": "2026-12-05T01:20:41.411291+00:00",
+   "status": "OK — watching 54 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1751,7 +1751,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-04T23:58:18.444678+00:00",
+   "checked": "2026-12-05T01:20:48.204938+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -2765,6 +2765,14 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-black-bolt-white-flare-unova-heavy-hitters-premium-collection-box",
    "time": "2026-12-04T23:02:51.256364+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - 30th Celebration - Ultra Premium Collection (LIMIT 1) (Day (Espeon))",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-30th-celebration-ultra-premium-collection",
+   "time": "2026-12-05T01:20:50.665979+00:00"
   }
  ],
  "news_seen": [],
@@ -2781,6 +2789,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-04T23:58:19.775416+00:00",
+ "last_news_check": "2026-12-05T01:20:49.632479+00:00",
  "welcomed": true
 }
