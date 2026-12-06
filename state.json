@@ -44,7 +44,7 @@
      "p": "84.95"
     }
    },
-   "checked": "2026-12-06T18:50:22.140275+00:00",
+   "checked": "2026-12-06T19:41:26.506236+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -359,7 +359,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-06T18:50:23.714115+00:00",
+   "checked": "2026-12-06T19:41:27.767004+00:00",
    "status": "OK — watching 59 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -850,7 +850,7 @@
      "p": "54.99"
     }
    },
-   "checked": "2026-12-06T18:50:25.193590+00:00",
+   "checked": "2026-12-06T19:41:29.104415+00:00",
    "status": "OK — watching 114 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1117,7 +1117,7 @@
      "p": "0.10"
     }
    },
-   "checked": "2026-12-06T18:50:32.111083+00:00",
+   "checked": "2026-12-06T19:41:35.877531+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1660,7 +1660,7 @@
      "p": "249.99"
     },
     "46060563890353": {
-     "a": false,
+     "a": true,
      "p": "9.99"
     },
     "48310473392305": {
@@ -1680,7 +1680,7 @@
      "p": "159.99"
     }
    },
-   "checked": "2026-12-06T18:50:40.047435+00:00",
+   "checked": "2026-12-06T19:41:43.166117+00:00",
    "status": "OK — watching 35 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1819,7 +1819,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-06T18:50:46.592579+00:00",
+   "checked": "2026-12-06T19:41:49.393460+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -2857,6 +2857,14 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-mega-symphonia-japanese-booster-m1s-pack-box",
    "time": "2026-12-06T18:50:49.197628+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Snow Hazard (SV2P) Japanese Booster Pack/Box (Pack)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-snow-hazard-japanese-booster-sv2p-pack-box",
+   "time": "2026-12-06T19:41:51.585965+00:00"
   }
  ],
  "news_seen": [],
@@ -2873,6 +2881,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-06T18:50:47.917770+00:00",
+ "last_news_check": "2026-12-06T19:41:50.697587+00:00",
  "welcomed": true
 }
