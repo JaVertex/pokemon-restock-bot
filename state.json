@@ -44,7 +44,7 @@
      "p": "84.95"
     }
    },
-   "checked": "2026-12-06T22:22:51.644371+00:00",
+   "checked": "2026-12-06T23:12:43.777210+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -359,7 +359,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-06T22:22:52.903006+00:00",
+   "checked": "2026-12-06T23:12:45.107844+00:00",
    "status": "OK — watching 59 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -850,7 +850,7 @@
      "p": "54.99"
     }
    },
-   "checked": "2026-12-06T22:22:54.224913+00:00",
+   "checked": "2026-12-06T23:12:46.599708+00:00",
    "status": "OK — watching 114 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1117,7 +1117,7 @@
      "p": "0.10"
     }
    },
-   "checked": "2026-12-06T22:23:01.008948+00:00",
+   "checked": "2026-12-06T23:12:53.581324+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1512,7 +1512,7 @@
      "p": "49.99"
     },
     "47686734086321": {
-     "a": true,
+     "a": false,
      "p": "289.99"
     },
     "41543498432689": {
@@ -1652,7 +1652,7 @@
      "p": "239.99"
     },
     "46060556026033": {
-     "a": false,
+     "a": true,
      "p": "8.99"
     },
     "46060563857585": {
@@ -1680,7 +1680,7 @@
      "p": "159.99"
     }
    },
-   "checked": "2026-12-06T22:23:08.471625+00:00",
+   "checked": "2026-12-06T23:13:01.280662+00:00",
    "status": "OK — watching 35 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1819,7 +1819,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-06T22:23:14.773911+00:00",
+   "checked": "2026-12-06T23:13:08.178353+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -2865,6 +2865,14 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-snow-hazard-japanese-booster-sv2p-pack-box",
    "time": "2026-12-06T19:41:51.585965+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Clay Burst (SV2D) Japanese Booster Pack/Box (Pack)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-clay-burst-japanese-booster-sv2d-pack-box",
+   "time": "2026-12-06T23:13:10.747832+00:00"
   }
  ],
  "news_seen": [],
@@ -2881,6 +2889,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-06T22:23:16.069988+00:00",
+ "last_news_check": "2026-12-06T23:13:09.839329+00:00",
  "welcomed": true
 }
