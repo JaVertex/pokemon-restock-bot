@@ -44,7 +44,7 @@
      "p": "84.95"
     }
    },
-   "checked": "2026-12-07T21:01:49.529241+00:00",
+   "checked": "2026-12-07T22:03:35.026607+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -359,7 +359,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-07T21:01:50.954516+00:00",
+   "checked": "2026-12-07T22:03:36.469391+00:00",
    "status": "OK — watching 58 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -547,7 +547,7 @@
     },
     "49196564152474": {
      "a": true,
-     "p": "109.99"
+     "p": "119.99"
     },
     "43454600020122": {
      "a": true,
@@ -738,7 +738,7 @@
      "p": "69.99"
     },
     "48667953135770": {
-     "a": false,
+     "a": true,
      "p": "89.99"
     },
     "48668142928026": {
@@ -878,8 +878,8 @@
      "p": "44.99"
     }
    },
-   "checked": "2026-12-07T21:01:52.366257+00:00",
-   "status": "OK — watching 121 sealed Pokémon products"
+   "checked": "2026-12-07T22:03:38.076322+00:00",
+   "status": "OK — watching 123 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
    "initialized": true,
@@ -1145,7 +1145,7 @@
      "p": "0.10"
     }
    },
-   "checked": "2026-12-07T21:01:59.418250+00:00",
+   "checked": "2026-12-07T22:03:45.240725+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1708,7 +1708,7 @@
      "p": "159.99"
     }
    },
-   "checked": "2026-12-07T21:02:08.867186+00:00",
+   "checked": "2026-12-07T22:03:53.941163+00:00",
    "status": "OK — watching 35 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1847,7 +1847,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-07T21:02:15.408596+00:00",
+   "checked": "2026-12-07T22:04:01.290339+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -2957,6 +2957,14 @@
    "where": "Cardboard Memories",
    "link": "https://www.cardboardmemories.ca/products/pokemon-scarlet-and-violet-prismatic-evolutions-mini-tins-glaceon",
    "time": "2026-12-07T12:42:06.284425+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - 2026 - 30th Celebration - Booster Bundle",
+   "where": "Cardboard Memories",
+   "link": "https://www.cardboardmemories.ca/products/pokemon-2026-30th-celebration-booster-bundle",
+   "time": "2026-12-07T22:04:03.845545+00:00"
   }
  ],
  "news_seen": [],
@@ -2973,6 +2981,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-07T21:02:16.734817+00:00",
+ "last_news_check": "2026-12-07T22:04:02.782586+00:00",
  "welcomed": true
 }
