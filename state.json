@@ -44,7 +44,7 @@
      "p": "84.95"
     }
    },
-   "checked": "2026-12-08T19:34:16.447302+00:00",
+   "checked": "2026-12-08T20:29:43.942756+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -307,7 +307,7 @@
      "p": "474.99"
     },
     "67606773530804": {
-     "a": false,
+     "a": true,
      "p": "499.99"
     },
     "50478709604532": {
@@ -357,10 +357,14 @@
     "44382449336500": {
      "a": true,
      "p": "39.99"
+    },
+    "67579291992244": {
+     "a": true,
+     "p": "94.99"
     }
    },
-   "checked": "2026-12-08T19:34:17.753774+00:00",
-   "status": "OK — watching 59 sealed Pokémon products"
+   "checked": "2026-12-08T20:29:45.315432+00:00",
+   "status": "OK — watching 60 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -878,7 +882,7 @@
      "p": "44.99"
     }
    },
-   "checked": "2026-12-08T19:34:19.371833+00:00",
+   "checked": "2026-12-08T20:29:47.505681+00:00",
    "status": "OK — watching 123 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1145,7 +1149,7 @@
      "p": "0.10"
     }
    },
-   "checked": "2026-12-08T19:34:26.649464+00:00",
+   "checked": "2026-12-08T20:29:54.712499+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1728,7 +1732,7 @@
      "p": "1499.99"
     }
    },
-   "checked": "2026-12-08T19:34:35.038582+00:00",
+   "checked": "2026-12-08T20:30:03.487719+00:00",
    "status": "OK — watching 38 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1867,7 +1871,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-08T19:34:41.488297+00:00",
+   "checked": "2026-12-08T20:30:10.145107+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3025,6 +3029,22 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-dragon-majesty-elite-trainer-box",
    "time": "2026-12-08T19:34:43.875764+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - 30th Celebration - Booster Bundle",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-30th-celebration-booster-bundle",
+   "time": "2026-12-08T20:30:12.715139+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - 30th Celebration - Ultra Premium Collection (LIMIT 1) (Night (Umbreon))",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-30th-celebration-ultra-premium-collection",
+   "time": "2026-12-08T20:30:14.952362+00:00"
   }
  ],
  "news_seen": [],
@@ -3041,6 +3061,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-08T19:34:42.799083+00:00",
+ "last_news_check": "2026-12-08T20:30:11.624295+00:00",
  "welcomed": true
 }
