@@ -48,7 +48,7 @@
      "p": "79.95"
     }
    },
-   "checked": "2026-12-11T21:04:16.757698+00:00",
+   "checked": "2026-12-12T11:00:30.283202+00:00",
    "status": "OK — watching 7 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -260,7 +260,7 @@
     },
     "50478654718132": {
      "a": true,
-     "p": "269.99"
+     "p": "239.99"
     },
     "67581580804276": {
      "a": true,
@@ -371,8 +371,8 @@
      "p": "379.99"
     }
    },
-   "checked": "2026-12-11T21:04:18.298255+00:00",
-   "status": "OK — watching 62 sealed Pokémon products"
+   "checked": "2026-12-12T11:00:31.661742+00:00",
+   "status": "OK — watching 63 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -890,7 +890,7 @@
      "p": "44.99"
     }
    },
-   "checked": "2026-12-11T21:04:19.929699+00:00",
+   "checked": "2026-12-12T11:00:33.146183+00:00",
    "status": "OK — watching 122 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1058,23 +1058,23 @@
     },
     "68065890271462": {
      "a": false,
-     "p": "5.75"
+     "p": "5.95"
     },
     "68065890304230": {
      "a": false,
-     "p": "5.20"
+     "p": "5.35"
     },
     "68065890336998": {
      "a": false,
-     "p": "4.60"
+     "p": "4.75"
     },
     "68065890369766": {
      "a": false,
-     "p": "2.90"
+     "p": "3.00"
     },
     "68065890402534": {
      "a": false,
-     "p": "1.75"
+     "p": "1.80"
     },
     "68106421993702": {
      "a": false,
@@ -1157,7 +1157,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-11T21:04:27.293114+00:00",
+   "checked": "2026-12-12T11:00:40.632455+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1616,7 +1616,7 @@
      "p": "129.99"
     },
     "47880318976177": {
-     "a": false,
+     "a": true,
      "p": "1249.99"
     },
     "47880319795377": {
@@ -1748,7 +1748,7 @@
      "p": "7.99"
     }
    },
-   "checked": "2026-12-11T21:04:35.917442+00:00",
+   "checked": "2026-12-12T11:00:48.595524+00:00",
    "status": "OK — watching 36 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1887,7 +1887,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-11T21:04:43.432484+00:00",
+   "checked": "2026-12-12T11:00:55.201422+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3101,6 +3101,14 @@
    "where": "Top Shelf Collection",
    "link": "https://topshelfco.ca/products/pokemon-s-chinese-team-rockets-grand-ambition-exclusive-gift-box-briefcase",
    "time": "2026-12-11T21:04:46.236805+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Delta Reign Elite Trainer Box/Case (Sealed Case (10 Boxes))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-delta-reign-elite-trainer-box-case",
+   "time": "2026-12-12T11:00:57.660736+00:00"
   }
  ],
  "news_seen": [],
@@ -3117,6 +3125,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-11T21:04:44.965454+00:00",
+ "last_news_check": "2026-12-12T11:00:56.588442+00:00",
  "welcomed": true
 }
