@@ -48,7 +48,7 @@
      "p": "79.95"
     }
    },
-   "checked": "2026-12-12T11:00:30.283202+00:00",
+   "checked": "2026-12-13T02:46:05.832715+00:00",
    "status": "OK — watching 7 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -280,7 +280,7 @@
     },
     "50478688731316": {
      "a": true,
-     "p": "9.99"
+     "p": "7.99"
     },
     "43852726763700": {
      "a": true,
@@ -288,7 +288,7 @@
     },
     "67606719889588": {
      "a": true,
-     "p": "149.99"
+     "p": "129.99"
     },
     "44174649196724": {
      "a": true,
@@ -369,10 +369,14 @@
     "67642293289140": {
      "a": true,
      "p": "379.99"
+    },
+    "67638615933108": {
+     "a": true,
+     "p": "22.99"
     }
    },
-   "checked": "2026-12-12T11:00:31.661742+00:00",
-   "status": "OK — watching 63 sealed Pokémon products"
+   "checked": "2026-12-13T02:46:07.174013+00:00",
+   "status": "OK — watching 64 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -890,8 +894,8 @@
      "p": "44.99"
     }
    },
-   "checked": "2026-12-12T11:00:33.146183+00:00",
-   "status": "OK — watching 122 sealed Pokémon products"
+   "checked": "2026-12-13T02:46:08.690802+00:00",
+   "status": "OK — watching 123 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
    "initialized": true,
@@ -1157,7 +1161,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-12T11:00:40.632455+00:00",
+   "checked": "2026-12-13T02:46:15.747560+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1737,7 +1741,7 @@
     },
     "47679098650801": {
      "a": true,
-     "p": "1499.99"
+     "p": "1999.99"
     },
     "45747027640497": {
      "a": true,
@@ -1746,10 +1750,22 @@
     "45747027673265": {
      "a": true,
      "p": "7.99"
+    },
+    "40042280222897": {
+     "a": true,
+     "p": "999.99"
+    },
+    "46670833549489": {
+     "a": true,
+     "p": "89.99"
+    },
+    "46670833582257": {
+     "a": true,
+     "p": "539.99"
     }
    },
-   "checked": "2026-12-12T11:00:48.595524+00:00",
-   "status": "OK — watching 36 sealed Pokémon products"
+   "checked": "2026-12-13T02:46:23.098801+00:00",
+   "status": "OK — watching 38 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1867,7 +1883,7 @@
      "p": "99.99"
     },
     "45531186364592": {
-     "a": true,
+     "a": false,
      "p": "44.99"
     },
     "45531186397360": {
@@ -1887,7 +1903,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-12T11:00:55.201422+00:00",
+   "checked": "2026-12-13T02:46:29.740465+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3109,6 +3125,38 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-delta-reign-elite-trainer-box-case",
    "time": "2026-12-12T11:00:57.660736+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Re-Ment - Pokemon Terrarium - Collection Vol.10 - Blind Box",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/re-ment-pokemon-terrarium-collection-vol10-blind-box",
+   "time": "2026-12-13T02:46:32.162360+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Shining Legends Raichu GX Special Collection",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/raichu-gx-box",
+   "time": "2026-12-13T02:46:33.074201+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon First Partner Illustration Collection Series 1/One Box/Case (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-first-partner-illustration-collection-series-1-one-box-case-copy",
+   "time": "2026-12-13T02:46:33.983035+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon First Partner Illustration Collection Series 1/One Box/Case (Sealed Case (6 Boxes))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-first-partner-illustration-collection-series-1-one-box-case-copy",
+   "time": "2026-12-13T02:46:34.920236+00:00"
   }
  ],
  "news_seen": [],
@@ -3125,6 +3173,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-12T11:00:56.588442+00:00",
+ "last_news_check": "2026-12-13T02:46:31.125870+00:00",
  "welcomed": true
 }
