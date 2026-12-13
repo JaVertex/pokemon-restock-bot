@@ -48,7 +48,7 @@
      "p": "79.95"
     }
    },
-   "checked": "2026-12-13T02:46:05.832715+00:00",
+   "checked": "2026-12-13T16:43:16.874875+00:00",
    "status": "OK — watching 7 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -375,7 +375,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-12-13T02:46:07.174013+00:00",
+   "checked": "2026-12-13T16:43:18.225947+00:00",
    "status": "OK — watching 64 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -894,7 +894,7 @@
      "p": "44.99"
     }
    },
-   "checked": "2026-12-13T02:46:08.690802+00:00",
+   "checked": "2026-12-13T16:43:19.713856+00:00",
    "status": "OK — watching 123 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1161,7 +1161,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-13T02:46:15.747560+00:00",
+   "checked": "2026-12-13T16:43:26.954530+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1762,10 +1762,14 @@
     "46670833582257": {
      "a": true,
      "p": "539.99"
+    },
+    "40041805578417": {
+     "a": true,
+     "p": "2399.99"
     }
    },
-   "checked": "2026-12-13T02:46:23.098801+00:00",
-   "status": "OK — watching 38 sealed Pokémon products"
+   "checked": "2026-12-13T16:43:35.131462+00:00",
+   "status": "OK — watching 39 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1903,7 +1907,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-13T02:46:29.740465+00:00",
+   "checked": "2026-12-13T16:43:41.718670+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3157,6 +3161,14 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-first-partner-illustration-collection-series-1-one-box-case-copy",
    "time": "2026-12-13T02:46:34.920236+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Shining Legends Elite Trainer Box",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-shining-legends-elite-trainer-box",
+   "time": "2026-12-13T16:43:44.012767+00:00"
   }
  ],
  "news_seen": [],
@@ -3173,6 +3185,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-13T02:46:31.125870+00:00",
+ "last_news_check": "2026-12-13T16:43:43.090638+00:00",
  "welcomed": true
 }
