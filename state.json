@@ -72,7 +72,7 @@
      "p": "159.95"
     }
    },
-   "checked": "2026-12-17T19:16:18.598813+00:00",
+   "checked": "2026-12-17T22:54:47.481058+00:00",
    "status": "OK — watching 13 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -171,11 +171,11 @@
      "p": "199.99"
     },
     "44265344762036": {
-     "a": false,
+     "a": true,
      "p": "199.99"
     },
     "44265344794804": {
-     "a": false,
+     "a": true,
      "p": "199.99"
     },
     "44265344827572": {
@@ -183,11 +183,11 @@
      "p": "199.99"
     },
     "44265344860340": {
-     "a": false,
+     "a": true,
      "p": "199.99"
     },
     "44265344893108": {
-     "a": false,
+     "a": true,
      "p": "199.99"
     },
     "43901869818036": {
@@ -397,10 +397,18 @@
     "67638615933108": {
      "a": true,
      "p": "22.99"
+    },
+    "44245832695988": {
+     "a": true,
+     "p": "259.99"
+    },
+    "44245833777332": {
+     "a": true,
+     "p": "259.99"
     }
    },
-   "checked": "2026-12-17T19:16:20.046944+00:00",
-   "status": "OK — watching 61 sealed Pokémon products"
+   "checked": "2026-12-17T22:54:48.880087+00:00",
+   "status": "OK — watching 64 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -926,7 +934,7 @@
      "p": "19.99"
     }
    },
-   "checked": "2026-12-17T19:16:21.522742+00:00",
+   "checked": "2026-12-17T22:54:50.356013+00:00",
    "status": "OK — watching 124 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1193,7 +1201,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-17T19:16:29.314203+00:00",
+   "checked": "2026-12-17T22:54:58.116291+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1798,9 +1806,21 @@
     "40041805578417": {
      "a": true,
      "p": "2399.99"
+    },
+    "42455976247473": {
+     "a": true,
+     "p": "229.99"
+    },
+    "42455976280241": {
+     "a": true,
+     "p": "229.99"
+    },
+    "42611294011569": {
+     "a": false,
+     "p": "1749.99"
     }
    },
-   "checked": "2026-12-17T19:16:37.372662+00:00",
+   "checked": "2026-12-17T22:55:06.838985+00:00",
    "status": "OK — watching 38 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1939,7 +1959,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-17T19:16:44.106930+00:00",
+   "checked": "2026-12-17T22:55:13.622401+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3241,6 +3261,70 @@
    "where": "Hobbiesville (Toronto & Ottawa)",
    "link": "https://hobbiesville.com/products/pokemon-wonderful-waters-mini-tin-display",
    "time": "2026-12-17T19:16:47.857130+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - S-Chinese - Terastal Grand Gathering - Binder Gift Box Set (Espeon)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-s-chinese-terastal-grand-gathering-binder-gift-box-set",
+   "time": "2026-12-17T22:55:16.033042+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - S-Chinese - Terastal Grand Gathering - Binder Gift Box Set (Umbreon)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-s-chinese-terastal-grand-gathering-binder-gift-box-set",
+   "time": "2026-12-17T22:55:16.949704+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - S-Chinese - Terastal Grand Gathering - Binder Gift Box Set (Leafeon)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-s-chinese-terastal-grand-gathering-binder-gift-box-set",
+   "time": "2026-12-17T22:55:17.869605+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - S-Chinese - Terastal Grand Gathering - Binder Gift Box Set (Sylveon)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-s-chinese-terastal-grand-gathering-binder-gift-box-set",
+   "time": "2026-12-17T22:55:18.779292+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - S-Chinese Binder Set - Eevee Advanced Gift Box (Vaporeon)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-s-chinese-booster-box-eevee-advanced-gift-box-vaporeon",
+   "time": "2026-12-17T22:55:19.702241+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - S-Chinese Binder Set - Eevee Advanced Gift Box (Jolteon)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-s-chinese-booster-box-eevee-advanced-gift-box-jolteon",
+   "time": "2026-12-17T22:55:20.639711+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Scarlet & Violet Elite Trainer Box/Case (Koraidon)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-scarlet-violet-elite-trainer-box",
+   "time": "2026-12-17T22:55:21.564612+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Scarlet & Violet Elite Trainer Box/Case (Miraidon)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-scarlet-violet-elite-trainer-box",
+   "time": "2026-12-17T22:55:22.483447+00:00"
   }
  ],
  "news_seen": [],
@@ -3257,6 +3341,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-17T19:16:45.798173+00:00",
+ "last_news_check": "2026-12-17T22:55:15.101228+00:00",
  "welcomed": true
 }
