@@ -64,7 +64,7 @@
      "p": "79.95"
     }
    },
-   "checked": "2026-12-17T01:14:51.867496+00:00",
+   "checked": "2026-12-17T07:23:41.386656+00:00",
    "status": "OK — watching 11 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -391,7 +391,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-12-17T01:14:53.342471+00:00",
+   "checked": "2026-12-17T07:23:42.914749+00:00",
    "status": "OK — watching 61 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -918,7 +918,7 @@
      "p": "19.99"
     }
    },
-   "checked": "2026-12-17T01:14:55.063160+00:00",
+   "checked": "2026-12-17T07:23:44.566565+00:00",
    "status": "OK — watching 124 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1185,7 +1185,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-17T01:15:02.219535+00:00",
+   "checked": "2026-12-17T07:23:51.610307+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1792,7 +1792,7 @@
      "p": "2399.99"
     }
    },
-   "checked": "2026-12-17T01:15:10.494509+00:00",
+   "checked": "2026-12-17T07:23:58.711809+00:00",
    "status": "OK — watching 38 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1931,7 +1931,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-17T01:15:17.518395+00:00",
+   "checked": "2026-12-17T07:24:05.431849+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3233,6 +3233,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-17T01:15:19.231530+00:00",
+ "last_news_check": "2026-12-17T07:24:06.951097+00:00",
  "welcomed": true
 }
