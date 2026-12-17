@@ -64,7 +64,7 @@
      "p": "79.95"
     }
    },
-   "checked": "2026-12-17T07:23:41.386656+00:00",
+   "checked": "2026-12-17T14:31:47.104291+00:00",
    "status": "OK — watching 11 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -391,7 +391,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-12-17T07:23:42.914749+00:00",
+   "checked": "2026-12-17T14:31:48.605570+00:00",
    "status": "OK — watching 61 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -918,7 +918,7 @@
      "p": "19.99"
     }
    },
-   "checked": "2026-12-17T07:23:44.566565+00:00",
+   "checked": "2026-12-17T14:31:50.201683+00:00",
    "status": "OK — watching 124 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1086,23 +1086,23 @@
     },
     "68065890271462": {
      "a": false,
-     "p": "6.45"
+     "p": "6.55"
     },
     "68065890304230": {
      "a": false,
-     "p": "5.80"
+     "p": "5.90"
     },
     "68065890336998": {
      "a": false,
-     "p": "5.15"
+     "p": "5.25"
     },
     "68065890369766": {
      "a": false,
-     "p": "3.25"
+     "p": "3.30"
     },
     "68065890402534": {
      "a": false,
-     "p": "1.95"
+     "p": "2.00"
     },
     "68106421993702": {
      "a": false,
@@ -1185,7 +1185,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-17T07:23:51.610307+00:00",
+   "checked": "2026-12-17T14:31:57.519624+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1792,7 +1792,7 @@
      "p": "2399.99"
     }
    },
-   "checked": "2026-12-17T07:23:58.711809+00:00",
+   "checked": "2026-12-17T14:32:05.903798+00:00",
    "status": "OK — watching 38 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1931,7 +1931,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-17T07:24:05.431849+00:00",
+   "checked": "2026-12-17T14:32:13.408248+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3233,6 +3233,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-17T07:24:06.951097+00:00",
+ "last_news_check": "2026-12-17T14:32:14.994124+00:00",
  "welcomed": true
 }
