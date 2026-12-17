@@ -58,10 +58,14 @@
     "72788918370442": {
      "a": false,
      "p": "100.00"
+    },
+    "72825579307146": {
+     "a": true,
+     "p": "79.95"
     }
    },
-   "checked": "2026-12-16T19:51:55.929518+00:00",
-   "status": "OK — watching 10 sealed Pokémon products"
+   "checked": "2026-12-17T01:14:51.867496+00:00",
+   "status": "OK — watching 11 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
    "initialized": true,
@@ -387,7 +391,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-12-16T19:51:57.401856+00:00",
+   "checked": "2026-12-17T01:14:53.342471+00:00",
    "status": "OK — watching 61 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -643,11 +647,11 @@
     },
     "49196586631322": {
      "a": true,
-     "p": "9.99"
+     "p": "8.99"
     },
     "49196474728602": {
      "a": true,
-     "p": "59.99"
+     "p": "49.99"
     },
     "48599872831642": {
      "a": true,
@@ -914,8 +918,8 @@
      "p": "19.99"
     }
    },
-   "checked": "2026-12-16T19:51:58.942563+00:00",
-   "status": "OK — watching 125 sealed Pokémon products"
+   "checked": "2026-12-17T01:14:55.063160+00:00",
+   "status": "OK — watching 124 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
    "initialized": true,
@@ -1181,7 +1185,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-16T19:52:06.423577+00:00",
+   "checked": "2026-12-17T01:15:02.219535+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1788,8 +1792,8 @@
      "p": "2399.99"
     }
    },
-   "checked": "2026-12-16T19:52:15.099143+00:00",
-   "status": "OK — watching 39 sealed Pokémon products"
+   "checked": "2026-12-17T01:15:10.494509+00:00",
+   "status": "OK — watching 38 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1927,7 +1931,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-16T19:52:22.074554+00:00",
+   "checked": "2026-12-17T01:15:17.518395+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3205,6 +3209,14 @@
    "where": "Cardboard Memories",
    "link": "https://www.cardboardmemories.ca/products/pokemon-scarlet-and-violet-black-and-white-black-bolt-booster-pack",
    "time": "2026-12-15T22:39:52.960303+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon White Flare + Black Bolt Pack Bundle (3 Of Each pack)",
+   "where": "Hobbiesville (Toronto & Ottawa)",
+   "link": "https://hobbiesville.com/products/pokemon-white-flare-black-bolt-pack-bundle-3-of-each-pack",
+   "time": "2026-12-17T01:15:20.231429+00:00"
   }
  ],
  "news_seen": [],
@@ -3221,6 +3233,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-16T19:52:23.622665+00:00",
+ "last_news_check": "2026-12-17T01:15:19.231530+00:00",
  "welcomed": true
 }
