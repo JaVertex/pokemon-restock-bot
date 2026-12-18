@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-18T19:33:41.427461+00:00",
+   "checked": "2026-12-18T23:03:30.517542+00:00",
    "status": "OK — watching 16 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -419,7 +419,7 @@
      "p": "259.99"
     }
    },
-   "checked": "2026-12-18T19:33:43.024128+00:00",
+   "checked": "2026-12-18T23:03:31.928005+00:00",
    "status": "OK — watching 64 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -944,10 +944,22 @@
     "45963241521306": {
      "a": true,
      "p": "19.99"
+    },
+    "45740774981786": {
+     "a": true,
+     "p": "129.99"
+    },
+    "48668129689754": {
+     "a": true,
+     "p": "69.99"
+    },
+    "48668114878618": {
+     "a": true,
+     "p": "69.99"
     }
    },
-   "checked": "2026-12-18T19:33:44.532572+00:00",
-   "status": "OK — watching 124 sealed Pokémon products"
+   "checked": "2026-12-18T23:03:33.427172+00:00",
+   "status": "OK — watching 127 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
    "initialized": true,
@@ -1213,7 +1225,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-18T19:33:51.889788+00:00",
+   "checked": "2026-12-18T23:03:40.579888+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1240,7 +1252,7 @@
      "p": "169.99"
     },
     "48125867196593": {
-     "a": true,
+     "a": false,
      "p": "1009.99"
     },
     "45590969712817": {
@@ -1840,8 +1852,8 @@
      "p": "1699.99"
     }
    },
-   "checked": "2026-12-18T19:34:00.437636+00:00",
-   "status": "OK — watching 38 sealed Pokémon products"
+   "checked": "2026-12-18T23:03:48.115986+00:00",
+   "status": "OK — watching 34 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1979,7 +1991,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-18T19:34:07.722675+00:00",
+   "checked": "2026-12-18T23:03:54.832130+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3369,6 +3381,30 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-twilight-masquerade-elite-trainer-box",
    "time": "2026-12-18T08:00:37.512694+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Scarlet and Violet - Black and White - Unova Victini Illustration Collection Box",
+   "where": "Cardboard Memories",
+   "link": "https://www.cardboardmemories.ca/products/pokemon-scarlet-and-violet-black-and-white-unova-victini-illustration-collection-box",
+   "time": "2026-12-18T23:03:57.242327+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - 2026 - 30th Celebration - Tech Sticker Collection - Lucario",
+   "where": "Cardboard Memories",
+   "link": "https://www.cardboardmemories.ca/products/pokemon-2026-30th-celebration-tech-sticker-collection-lucario",
+   "time": "2026-12-18T23:03:58.357729+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - 2026 - 30th Celebration - Tech Sticker Collection - Alolan Exeggutor",
+   "where": "Cardboard Memories",
+   "link": "https://www.cardboardmemories.ca/products/pokemon-2026-30th-celebration-tech-sticker-collection-alolan-exeggutor",
+   "time": "2026-12-18T23:03:59.488464+00:00"
   }
  ],
  "news_seen": [],
@@ -3385,6 +3421,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-18T19:34:09.456526+00:00",
+ "last_news_check": "2026-12-18T23:03:56.131960+00:00",
  "welcomed": true
 }
