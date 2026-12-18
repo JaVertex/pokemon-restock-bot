@@ -72,11 +72,11 @@
      "p": "159.95"
     },
     "72846515667082": {
-     "a": true,
+     "a": false,
      "p": "22.95"
     },
     "72846496858250": {
-     "a": true,
+     "a": false,
      "p": "22.95"
     },
     "72846449082506": {
@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-18T01:58:04.600653+00:00",
+   "checked": "2026-12-18T08:00:08.801110+00:00",
    "status": "OK — watching 16 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -419,7 +419,7 @@
      "p": "259.99"
     }
    },
-   "checked": "2026-12-18T01:58:05.966552+00:00",
+   "checked": "2026-12-18T08:00:10.253890+00:00",
    "status": "OK — watching 64 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -946,7 +946,7 @@
      "p": "19.99"
     }
    },
-   "checked": "2026-12-18T01:58:07.462713+00:00",
+   "checked": "2026-12-18T08:00:11.740856+00:00",
    "status": "OK — watching 124 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1213,7 +1213,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-18T01:58:14.891416+00:00",
+   "checked": "2026-12-18T08:00:19.386451+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1830,10 +1830,18 @@
     "42611294011569": {
      "a": false,
      "p": "1749.99"
+    },
+    "43609061359793": {
+     "a": true,
+     "p": "169.99"
+    },
+    "43609061392561": {
+     "a": false,
+     "p": "1699.99"
     }
    },
-   "checked": "2026-12-18T01:58:22.899408+00:00",
-   "status": "OK — watching 38 sealed Pokémon products"
+   "checked": "2026-12-18T08:00:27.782015+00:00",
+   "status": "OK — watching 39 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1971,7 +1979,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-18T01:58:29.433221+00:00",
+   "checked": "2026-12-18T08:00:34.991336+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3353,6 +3361,14 @@
    "where": "Hobbiesville (Toronto & Ottawa)",
    "link": "https://hobbiesville.com/products/pokemon-mega-evolution-tcg-stacking-tin-mega-lucario-pre-order",
    "time": "2026-12-18T01:58:32.832417+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Twilight Masquerade Elite Trainer Box (Elite Trainer Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-twilight-masquerade-elite-trainer-box",
+   "time": "2026-12-18T08:00:37.512694+00:00"
   }
  ],
  "news_seen": [],
@@ -3369,6 +3385,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-18T01:58:30.864656+00:00",
+ "last_news_check": "2026-12-18T08:00:36.523947+00:00",
  "welcomed": true
 }
