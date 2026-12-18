@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-18T08:00:08.801110+00:00",
+   "checked": "2026-12-18T14:55:00.704983+00:00",
    "status": "OK — watching 16 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -419,7 +419,7 @@
      "p": "259.99"
     }
    },
-   "checked": "2026-12-18T08:00:10.253890+00:00",
+   "checked": "2026-12-18T14:55:02.225728+00:00",
    "status": "OK — watching 64 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -946,7 +946,7 @@
      "p": "19.99"
     }
    },
-   "checked": "2026-12-18T08:00:11.740856+00:00",
+   "checked": "2026-12-18T14:55:03.776044+00:00",
    "status": "OK — watching 124 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1114,15 +1114,15 @@
     },
     "68065890271462": {
      "a": false,
-     "p": "6.55"
+     "p": "6.60"
     },
     "68065890304230": {
      "a": false,
-     "p": "5.90"
+     "p": "5.95"
     },
     "68065890336998": {
      "a": false,
-     "p": "5.25"
+     "p": "5.30"
     },
     "68065890369766": {
      "a": false,
@@ -1213,7 +1213,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-18T08:00:19.386451+00:00",
+   "checked": "2026-12-18T14:55:11.273087+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1840,7 +1840,7 @@
      "p": "1699.99"
     }
    },
-   "checked": "2026-12-18T08:00:27.782015+00:00",
+   "checked": "2026-12-18T14:55:20.646762+00:00",
    "status": "OK — watching 39 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -1979,7 +1979,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-18T08:00:34.991336+00:00",
+   "checked": "2026-12-18T14:55:27.993142+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3385,6 +3385,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-18T08:00:36.523947+00:00",
+ "last_news_check": "2026-12-18T14:55:29.676296+00:00",
  "welcomed": true
 }
