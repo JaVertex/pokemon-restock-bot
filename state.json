@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-19T13:38:36.420229+00:00",
+   "checked": "2026-12-19T17:55:37.512290+00:00",
    "status": "OK — watching 16 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -423,7 +423,7 @@
      "p": "79.99"
     }
    },
-   "checked": "2026-12-19T13:38:37.779892+00:00",
+   "checked": "2026-12-19T17:55:38.828403+00:00",
    "status": "OK — watching 64 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -962,7 +962,7 @@
      "p": "69.99"
     }
    },
-   "checked": "2026-12-19T13:38:39.636463+00:00",
+   "checked": "2026-12-19T17:55:40.435809+00:00",
    "status": "OK — watching 127 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1229,7 +1229,7 @@
      "p": "0.15"
     }
    },
-   "checked": "2026-12-19T13:38:47.367747+00:00",
+   "checked": "2026-12-19T17:55:47.594873+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1854,10 +1854,26 @@
     "43609061392561": {
      "a": false,
      "p": "1699.99"
+    },
+    "48141114310833": {
+     "a": false,
+     "p": "49.99"
+    },
+    "48141114376369": {
+     "a": false,
+     "p": "299.99"
+    },
+    "48141402505393": {
+     "a": true,
+     "p": "129.99"
+    },
+    "48141402570929": {
+     "a": true,
+     "p": "699.99"
     }
    },
-   "checked": "2026-12-19T13:38:54.780210+00:00",
-   "status": "OK — watching 34 sealed Pokémon products"
+   "checked": "2026-12-19T17:55:55.620908+00:00",
+   "status": "OK — watching 35 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -1971,7 +1987,7 @@
      "p": "99.99"
     },
     "44518799016112": {
-     "a": true,
+     "a": false,
      "p": "99.99"
     },
     "45531186364592": {
@@ -1995,7 +2011,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-19T13:39:01.576208+00:00",
+   "checked": "2026-12-19T17:56:02.963263+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3417,6 +3433,22 @@
    "where": "Top Shelf Collection",
    "link": "https://topshelfco.ca/products/pokemon-30th-celebration-binder-collection",
    "time": "2026-12-19T07:45:58.449569+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Mega Rayquaza EX Premium Tournament Collection PRE ORDER (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-mega-rayquaza-ex-premium-tournament-collection",
+   "time": "2026-12-19T17:56:05.488914+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Mega Rayquaza EX Premium Tournament Collection PRE ORDER (Case (6 Boxes))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-mega-rayquaza-ex-premium-tournament-collection",
+   "time": "2026-12-19T17:56:06.747430+00:00"
   }
  ],
  "news_seen": [],
@@ -3433,6 +3465,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-19T13:39:03.167536+00:00",
+ "last_news_check": "2026-12-19T17:56:04.351298+00:00",
  "welcomed": true
 }
