@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-21T07:37:49.924112+00:00",
+   "checked": "2026-12-21T17:13:39.464041+00:00",
    "status": "OK — watching 16 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -423,7 +423,7 @@
      "p": "79.99"
     }
    },
-   "checked": "2026-12-21T07:37:51.196189+00:00",
+   "checked": "2026-12-21T17:13:40.983676+00:00",
    "status": "OK — watching 63 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -962,7 +962,7 @@
      "p": "69.99"
     }
    },
-   "checked": "2026-12-21T07:37:52.702687+00:00",
+   "checked": "2026-12-21T17:13:42.545468+00:00",
    "status": "OK — watching 127 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1233,7 +1233,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-21T07:38:00.074843+00:00",
+   "checked": "2026-12-21T17:13:50.199274+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1874,10 +1874,70 @@
     "48141402570929": {
      "a": true,
      "p": "699.99"
+    },
+    "48240237379761": {
+     "a": true,
+     "p": "7.99"
+    },
+    "48240237412529": {
+     "a": true,
+     "p": "119.99"
+    },
+    "48240237445297": {
+     "a": false,
+     "p": "2099.99"
+    },
+    "48237367230641": {
+     "a": true,
+     "p": "44.99"
+    },
+    "48237367263409": {
+     "a": true,
+     "p": "1099.99"
+    },
+    "48240229417137": {
+     "a": true,
+     "p": "19.99"
+    },
+    "48240229449905": {
+     "a": true,
+     "p": "469.99"
+    },
+    "48237367886001": {
+     "a": true,
+     "p": "34.99"
+    },
+    "48237367918769": {
+     "a": true,
+     "p": "329.99"
+    },
+    "48237367951537": {
+     "a": false,
+     "p": "1899.99"
+    },
+    "48240235348145": {
+     "a": false,
+     "p": "6.99"
+    },
+    "48240235380913": {
+     "a": true,
+     "p": "199.99"
+    },
+    "48240235413681": {
+     "a": false,
+     "p": "1199.99"
+    },
+    "48240235446449": {
+     "a": false,
+     "p": "6.99"
+    },
+    "48240235479217": {
+     "a": true,
+     "p": "799.99"
     }
    },
-   "checked": "2026-12-21T07:38:08.176625+00:00",
-   "status": "OK — watching 34 sealed Pokémon products"
+   "checked": "2026-12-21T17:13:57.984997+00:00",
+   "status": "OK — watching 36 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -2015,7 +2075,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-21T07:38:14.853065+00:00",
+   "checked": "2026-12-21T17:14:05.132982+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3453,6 +3513,86 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-mega-rayquaza-ex-premium-tournament-collection",
    "time": "2026-12-19T17:56:06.747430+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Flowing Fists Checklane Blister Pack / Box PRE ORDER (Tynamo)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-checklane-blister-pack",
+   "time": "2026-12-21T17:14:08.002050+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Flowing Fists Checklane Blister Pack / Box PRE ORDER (Inner (16 Blisters))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-checklane-blister-pack",
+   "time": "2026-12-21T17:14:09.066697+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Flowing Fists Booster Bundle Box/Case PRE ORDER (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-booster-bundle-box-case",
+   "time": "2026-12-21T17:14:10.072097+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Flowing Fists Booster Bundle Box/Case PRE ORDER (Sealed Case (25 Boxes))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-booster-bundle-box-case",
+   "time": "2026-12-21T17:14:11.082021+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokémon Flowing Fists 3-Pack Blister Pack/Case PRE ORDER (Wimpod)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-3-pack-blister-pack-case",
+   "time": "2026-12-21T17:14:12.080635+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokémon Flowing Fists 3-Pack Blister Pack/Case PRE ORDER (Sealed Case (24 Blisters))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-3-pack-blister-pack-case",
+   "time": "2026-12-21T17:14:13.058179+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Flowing Fists Build & Battle Box/Case PRE ORDER (Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-build-battle-box-case",
+   "time": "2026-12-21T17:14:14.089529+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Flowing Fists Build & Battle Box/Case PRE ORDER (Display (10 Boxes))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-build-battle-box-case",
+   "time": "2026-12-21T17:14:15.080668+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokémon Flowing Fists Booster Box/Case PRE ORDER (Booster / Box)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-booster-box-case",
+   "time": "2026-12-21T17:14:16.074849+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokémon Flowing Fists Booster Box/Case PRE ORDER (Sleeved Booster / Sealed Case (144 packs))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-flowing-fists-booster-box-case",
+   "time": "2026-12-21T17:14:16.074886+00:00"
   }
  ],
  "news_seen": [],
@@ -3469,6 +3609,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-21T07:38:16.172005+00:00",
+ "last_news_check": "2026-12-21T17:14:06.857499+00:00",
  "welcomed": true
 }
