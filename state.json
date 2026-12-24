@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-23T22:13:58.367362+00:00",
+   "checked": "2026-12-24T02:44:39.963562+00:00",
    "status": "OK — watching 14 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -347,7 +347,7 @@
      "p": "474.99"
     },
     "67606773530804": {
-     "a": true,
+     "a": false,
      "p": "499.99"
     },
     "50478709604532": {
@@ -399,7 +399,7 @@
      "p": "39.99"
     },
     "67579291992244": {
-     "a": true,
+     "a": false,
      "p": "94.99"
     },
     "67642293289140": {
@@ -421,10 +421,74 @@
     "67628231327924": {
      "a": true,
      "p": "79.99"
+    },
+    "67634296324276": {
+     "a": false,
+     "p": "149.99"
+    },
+    "67642761674932": {
+     "a": false,
+     "p": "54.99"
+    },
+    "67642761707700": {
+     "a": false,
+     "p": "54.99"
+    },
+    "67628233162932": {
+     "a": false,
+     "p": "119.99"
+    },
+    "67628233031860": {
+     "a": false,
+     "p": "119.99"
+    },
+    "67639890116788": {
+     "a": true,
+     "p": "319.99"
+    },
+    "67639478583476": {
+     "a": true,
+     "p": "19.99"
+    },
+    "67639477731508": {
+     "a": true,
+     "p": "219.99"
+    },
+    "67639473045684": {
+     "a": true,
+     "p": "44.99"
+    },
+    "67639469703348": {
+     "a": true,
+     "p": "6.99"
+    },
+    "67639466361012": {
+     "a": false,
+     "p": "109.99"
+    },
+    "67603332923572": {
+     "a": false,
+     "p": "79.99"
+    },
+    "67603331809460": {
+     "a": false,
+     "p": "47.99"
+    },
+    "67603331186868": {
+     "a": false,
+     "p": "79.99"
+    },
+    "67603328172212": {
+     "a": false,
+     "p": "47.99"
+    },
+    "67579296219316": {
+     "a": false,
+     "p": "39.99"
     }
    },
-   "checked": "2026-12-23T22:13:59.845825+00:00",
-   "status": "OK — watching 60 sealed Pokémon products"
+   "checked": "2026-12-24T02:44:45.587726+00:00",
+   "status": "OK — watching 38 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -966,8 +1030,8 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-23T22:14:01.446921+00:00",
-   "status": "OK — watching 128 sealed Pokémon products"
+   "checked": "2026-12-24T02:44:46.906214+00:00",
+   "status": "OK — watching 127 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
    "initialized": true,
@@ -1237,7 +1301,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-23T22:14:09.735591+00:00",
+   "checked": "2026-12-24T02:44:54.472361+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1940,7 +2004,7 @@
      "p": "799.99"
     }
    },
-   "checked": "2026-12-23T22:14:18.515693+00:00",
+   "checked": "2026-12-24T02:45:02.999446+00:00",
    "status": "OK — watching 34 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -2079,7 +2143,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-23T22:14:25.857772+00:00",
+   "checked": "2026-12-24T02:45:09.277472+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3605,6 +3669,46 @@
    "where": "Cardboard Memories",
    "link": "https://www.cardboardmemories.ca/products/pokemon-scarlet-and-violet-black-and-white-unova-poster-collection-box",
    "time": "2026-12-23T22:14:28.565331+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Flowing Fists - Elite Trainer Box + Booster Box (PRE-ORDER FOR 02/06/2027)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-flowing-fists-elite-trainer-box-booster-box",
+   "time": "2026-12-24T02:45:11.805377+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Flowing Fists - 3 Pack Blister (PRE-ORDER FOR 02/06/2027)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-flowing-fists-3-pack-blister",
+   "time": "2026-12-24T02:45:12.690695+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Flowing Fists - Booster Box (PRE-ORDER FOR 02/06/2027)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-flowing-fists-booster-box",
+   "time": "2026-12-24T02:45:13.567543+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Flowing Fists - Booster Bundle (PRE-ORDER FOR 02/06/2027)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-flowing-fists-booster-bundle",
+   "time": "2026-12-24T02:45:14.448775+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Flowing Fists - Checklane Blister (PRE-ORDER FOR 02/06/2027)",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-flowing-fists-checklane-blister",
+   "time": "2026-12-24T02:45:15.326106+00:00"
   }
  ],
  "news_seen": [],
@@ -3621,6 +3725,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-23T22:14:27.456820+00:00",
+ "last_news_check": "2026-12-24T02:45:10.793245+00:00",
  "welcomed": true
 }
