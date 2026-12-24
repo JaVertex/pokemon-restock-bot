@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-24T02:44:39.963562+00:00",
+   "checked": "2026-12-24T09:29:37.462009+00:00",
    "status": "OK — watching 14 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -485,10 +485,14 @@
     "67579296219316": {
      "a": false,
      "p": "39.99"
+    },
+    "43982404911284": {
+     "a": true,
+     "p": "39.99"
     }
    },
-   "checked": "2026-12-24T02:44:45.587726+00:00",
-   "status": "OK — watching 38 sealed Pokémon products"
+   "checked": "2026-12-24T09:29:38.957051+00:00",
+   "status": "OK — watching 61 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -1030,7 +1034,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-24T02:44:46.906214+00:00",
+   "checked": "2026-12-24T09:29:40.845424+00:00",
    "status": "OK — watching 127 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1198,7 +1202,7 @@
     },
     "68065890271462": {
      "a": false,
-     "p": "6.10"
+     "p": "6.15"
     },
     "68065890304230": {
      "a": false,
@@ -1210,7 +1214,7 @@
     },
     "68065890369766": {
      "a": false,
-     "p": "3.05"
+     "p": "3.10"
     },
     "68065890402534": {
      "a": false,
@@ -1301,7 +1305,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-24T02:44:54.472361+00:00",
+   "checked": "2026-12-24T09:29:48.846670+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -2004,7 +2008,7 @@
      "p": "799.99"
     }
    },
-   "checked": "2026-12-24T02:45:02.999446+00:00",
+   "checked": "2026-12-24T09:29:57.023316+00:00",
    "status": "OK — watching 34 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -2143,7 +2147,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-24T02:45:09.277472+00:00",
+   "checked": "2026-12-24T09:30:04.653716+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3709,6 +3713,14 @@
    "where": "Top Shelf Collection",
    "link": "https://topshelfco.ca/products/pokemon-flowing-fists-checklane-blister",
    "time": "2026-12-24T02:45:15.326106+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Box Set - Unova Poster Collection",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/pokemon-box-set-unova-poster-collection",
+   "time": "2026-12-24T09:30:07.125001+00:00"
   }
  ],
  "news_seen": [],
@@ -3725,6 +3737,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-24T02:45:10.793245+00:00",
+ "last_news_check": "2026-12-24T09:30:06.109416+00:00",
  "welcomed": true
 }
