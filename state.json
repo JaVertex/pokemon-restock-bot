@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-24T21:41:54.818476+00:00",
+   "checked": "2026-12-25T01:54:07.336157+00:00",
    "status": "OK — watching 14 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -388,15 +388,15 @@
     },
     "44382449270964": {
      "a": true,
-     "p": "39.99"
+     "p": "34.99"
     },
     "44382449303732": {
      "a": true,
-     "p": "39.99"
+     "p": "34.99"
     },
     "44382449336500": {
      "a": true,
-     "p": "39.99"
+     "p": "34.99"
     },
     "67579291992244": {
      "a": false,
@@ -491,7 +491,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-24T21:41:56.193483+00:00",
+   "checked": "2026-12-25T01:54:08.737114+00:00",
    "status": "OK — watching 60 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -1034,7 +1034,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-24T21:41:57.694877+00:00",
+   "checked": "2026-12-25T01:54:10.451873+00:00",
    "status": "OK — watching 125 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1305,7 +1305,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-24T21:42:05.377102+00:00",
+   "checked": "2026-12-25T01:54:17.915327+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -2008,7 +2008,7 @@
      "p": "799.99"
     }
    },
-   "checked": "2026-12-24T21:42:13.031236+00:00",
+   "checked": "2026-12-25T01:54:25.902915+00:00",
    "status": "OK — watching 34 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -2147,7 +2147,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-24T21:42:19.450453+00:00",
+   "checked": "2026-12-25T01:54:32.468482+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3737,6 +3737,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-24T21:42:20.882378+00:00",
+ "last_news_check": "2026-12-25T01:54:33.882888+00:00",
  "welcomed": true
 }
