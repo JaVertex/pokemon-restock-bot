@@ -45,7 +45,7 @@
     },
     "50365738909834": {
      "a": false,
-     "p": "79.95"
+     "p": "75.95"
     },
     "72783616147594": {
      "a": false,
@@ -61,7 +61,7 @@
     },
     "72825579307146": {
      "a": true,
-     "p": "79.95"
+     "p": "75.95"
     },
     "72838740050058": {
      "a": true,
@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-25T15:58:40.456929+00:00",
+   "checked": "2026-12-25T21:15:04.023591+00:00",
    "status": "OK — watching 14 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -491,7 +491,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-25T15:58:41.776688+00:00",
+   "checked": "2026-12-25T21:15:05.448477+00:00",
    "status": "OK — watching 60 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -1034,7 +1034,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-25T15:58:43.575420+00:00",
+   "checked": "2026-12-25T21:15:07.082258+00:00",
    "status": "OK — watching 125 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1305,7 +1305,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-25T15:58:50.911229+00:00",
+   "checked": "2026-12-25T21:15:14.132483+00:00",
    "status": "OK — watching 6 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1788,7 +1788,7 @@
      "p": "2799.99"
     },
     "48204624363697": {
-     "a": true,
+     "a": false,
      "p": "89.99"
     },
     "46727917764785": {
@@ -2008,7 +2008,7 @@
      "p": "799.99"
     }
    },
-   "checked": "2026-12-25T15:58:58.964288+00:00",
+   "checked": "2026-12-25T21:15:21.529049+00:00",
    "status": "OK — watching 34 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -2147,7 +2147,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-25T15:59:05.589243+00:00",
+   "checked": "2026-12-25T21:15:28.331824+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3737,6 +3737,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-25T15:59:06.963806+00:00",
+ "last_news_check": "2026-12-25T21:15:29.704142+00:00",
  "welcomed": true
 }
