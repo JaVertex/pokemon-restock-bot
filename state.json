@@ -65,7 +65,7 @@
     },
     "72838740050058": {
      "a": true,
-     "p": "64.95"
+     "p": "59.95"
     },
     "72837905580170": {
      "a": false,
@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-26T14:24:49.937544+00:00",
+   "checked": "2026-12-26T19:00:31.344416+00:00",
    "status": "OK — watching 14 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -491,7 +491,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-26T14:24:51.311017+00:00",
+   "checked": "2026-12-26T19:00:32.798119+00:00",
    "status": "OK — watching 60 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -955,15 +955,15 @@
     },
     "48596833108122": {
      "a": true,
-     "p": "39.99"
+     "p": "34.99"
     },
     "48596831994010": {
      "a": true,
-     "p": "39.99"
+     "p": "34.99"
     },
     "48596831273114": {
      "a": true,
-     "p": "44.99"
+     "p": "34.99"
     },
     "48668106522778": {
      "a": true,
@@ -1034,7 +1034,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-26T14:24:52.807960+00:00",
+   "checked": "2026-12-26T19:00:34.354030+00:00",
    "status": "OK — watching 125 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1305,8 +1305,8 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-26T14:25:01.115223+00:00",
-   "status": "OK — watching 6 sealed Pokémon products"
+   "checked": "2026-12-26T19:00:42.602264+00:00",
+   "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
    "initialized": true,
@@ -2008,7 +2008,7 @@
      "p": "799.99"
     }
    },
-   "checked": "2026-12-26T14:25:07.135594+00:00",
+   "checked": "2026-12-26T19:00:51.968620+00:00",
    "status": "OK — watching 34 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -2147,7 +2147,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-26T14:25:13.693645+00:00",
+   "checked": "2026-12-26T19:00:59.110612+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3737,6 +3737,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-26T14:25:15.098455+00:00",
+ "last_news_check": "2026-12-26T19:01:00.628702+00:00",
  "welcomed": true
 }
