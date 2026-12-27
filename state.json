@@ -84,7 +84,7 @@
      "p": "22.95"
     }
    },
-   "checked": "2026-12-27T20:03:23.400075+00:00",
+   "checked": "2026-12-27T23:44:58.803335+00:00",
    "status": "OK — watching 14 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -491,7 +491,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-27T20:03:24.779618+00:00",
+   "checked": "2026-12-27T23:45:00.318114+00:00",
    "status": "OK — watching 59 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -1034,7 +1034,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-27T20:03:26.305426+00:00",
+   "checked": "2026-12-27T23:45:01.873206+00:00",
    "status": "OK — watching 124 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1305,7 +1305,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-27T20:03:33.642504+00:00",
+   "checked": "2026-12-27T23:45:10.163284+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -2006,10 +2006,22 @@
     "48240235479217": {
      "a": true,
      "p": "799.99"
+    },
+    "46727967113393": {
+     "a": true,
+     "p": "10.99"
+    },
+    "47289628065969": {
+     "a": true,
+     "p": "169.99"
+    },
+    "46727967146161": {
+     "a": false,
+     "p": "3049.99"
     }
    },
-   "checked": "2026-12-27T20:03:41.206225+00:00",
-   "status": "OK — watching 34 sealed Pokémon products"
+   "checked": "2026-12-27T23:45:18.454487+00:00",
+   "status": "OK — watching 28 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -2147,7 +2159,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-27T20:03:47.431530+00:00",
+   "checked": "2026-12-27T23:45:25.966639+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3721,6 +3733,22 @@
    "where": "Top Shelf Collection",
    "link": "https://topshelfco.ca/products/pokemon-box-set-unova-poster-collection",
    "time": "2026-12-24T09:30:07.125001+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Chaos Rising Checklane Blister Pack/Case (Pack)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-chaos-rising-blister-pack-case",
+   "time": "2026-12-27T23:45:28.625652+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Chaos Rising Checklane Blister Pack/Case (Inner (16 Packs))",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-chaos-rising-blister-pack-case",
+   "time": "2026-12-27T23:45:29.610333+00:00"
   }
  ],
  "news_seen": [],
@@ -3737,6 +3765,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-27T20:03:48.834607+00:00",
+ "last_news_check": "2026-12-27T23:45:27.532303+00:00",
  "welcomed": true
 }
