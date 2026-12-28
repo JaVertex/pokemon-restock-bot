@@ -60,7 +60,7 @@
      "p": "100.00"
     },
     "72825579307146": {
-     "a": true,
+     "a": false,
      "p": "64.95"
     },
     "72838740050058": {
@@ -82,9 +82,13 @@
     "72846449082506": {
      "a": false,
      "p": "22.95"
+    },
+    "73138538315914": {
+     "a": true,
+     "p": "29.95"
     }
    },
-   "checked": "2026-12-28T12:14:43.569552+00:00",
+   "checked": "2026-12-28T22:41:50.788508+00:00",
    "status": "OK — watching 14 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -491,7 +495,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-28T12:14:44.855229+00:00",
+   "checked": "2026-12-28T22:41:52.039322+00:00",
    "status": "OK — watching 59 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -1034,8 +1038,8 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-28T12:14:46.508091+00:00",
-   "status": "OK — watching 124 sealed Pokémon products"
+   "checked": "2026-12-28T22:41:53.587192+00:00",
+   "status": "OK — watching 123 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
    "initialized": true,
@@ -1305,7 +1309,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-28T12:14:53.843277+00:00",
+   "checked": "2026-12-28T22:42:00.886943+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1876,7 +1880,7 @@
      "p": "4.99"
     },
     "48374531260593": {
-     "a": true,
+     "a": false,
      "p": "119.99"
     },
     "48374531293361": {
@@ -2020,7 +2024,7 @@
      "p": "3049.99"
     }
    },
-   "checked": "2026-12-28T12:15:01.865323+00:00",
+   "checked": "2026-12-28T22:42:08.804316+00:00",
    "status": "OK — watching 28 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -2159,7 +2163,7 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-28T12:15:08.138245+00:00",
+   "checked": "2026-12-28T22:42:15.443852+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
@@ -3749,6 +3753,14 @@
    "where": "Pastime Sports & Games",
    "link": "https://pastimesports.ca/products/pokemon-chaos-rising-blister-pack-case",
    "time": "2026-12-27T23:45:29.610333+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Mega Evolution - Flowing Fists - Build and Battle Kit (Pre Order)",
+   "where": "Hobbiesville (Toronto & Ottawa)",
+   "link": "https://hobbiesville.com/products/pokemon-mega-evolution-flowing-fists-build-and-battle-kit-pre-order",
+   "time": "2026-12-28T22:42:17.863333+00:00"
   }
  ],
  "news_seen": [],
@@ -3765,6 +3777,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-28T12:15:09.521088+00:00",
+ "last_news_check": "2026-12-28T22:42:16.758568+00:00",
  "welcomed": true
 }
