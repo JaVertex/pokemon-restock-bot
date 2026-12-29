@@ -84,11 +84,15 @@
      "p": "22.95"
     },
     "73138538315914": {
-     "a": false,
-     "p": "29.95"
+     "a": true,
+     "p": "32.95"
+    },
+    "73181743546506": {
+     "a": true,
+     "p": "49.95"
     }
    },
-   "checked": "2026-12-29T12:57:20.073262+00:00",
+   "checked": "2026-12-29T20:42:30.037427+00:00",
    "status": "OK — watching 14 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -495,7 +499,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-29T12:57:21.399764+00:00",
+   "checked": "2026-12-29T20:42:31.412415+00:00",
    "status": "OK — watching 58 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -1038,7 +1042,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-29T12:57:23.201097+00:00",
+   "checked": "2026-12-29T20:42:32.893254+00:00",
    "status": "OK — watching 123 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1309,7 +1313,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-29T12:57:30.815809+00:00",
+   "checked": "2026-12-29T20:42:40.365522+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -2024,7 +2028,7 @@
      "p": "3049.99"
     }
    },
-   "checked": "2026-12-29T12:57:39.470553+00:00",
+   "checked": "2026-12-29T20:42:49.843353+00:00",
    "status": "OK — watching 28 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -2163,21 +2167,13 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-29T12:57:46.391799+00:00",
+   "checked": "2026-12-29T20:42:56.603035+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
  "custom_stores": [],
  "disabled": [],
  "history": [
-  {
-   "kind": "stock",
-   "label": "CONFIRMED",
-   "title": "Pokemon - Delta Reign - Booster Box (LIMIT 1)",
-   "where": "Top Shelf Collection",
-   "link": "https://topshelfco.ca/products/pokemon-delta-reign-booster-box",
-   "time": "2026-11-11T18:30:39.588530+00:00"
-  },
   {
    "kind": "stock",
    "label": "CONFIRMED",
@@ -3761,6 +3757,22 @@
    "where": "Hobbiesville (Toronto & Ottawa)",
    "link": "https://hobbiesville.com/products/pokemon-mega-evolution-flowing-fists-build-and-battle-kit-pre-order",
    "time": "2026-12-28T22:42:17.863333+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon TCG - Gem Pack Vol. 8 Booster Box (Simplified Chinese) (Pre Order)",
+   "where": "Hobbiesville (Toronto & Ottawa)",
+   "link": "https://hobbiesville.com/products/pokemon-tcg-gem-pack-vol-8-booster-box-simplified-chinese-pre-order",
+   "time": "2026-12-29T20:42:58.928047+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon - Mega Evolution - Flowing Fists - Build and Battle Kit (Pre Order)",
+   "where": "Hobbiesville (Toronto & Ottawa)",
+   "link": "https://hobbiesville.com/products/pokemon-mega-evolution-flowing-fists-build-and-battle-kit-pre-order",
+   "time": "2026-12-29T20:42:59.833138+00:00"
   }
  ],
  "news_seen": [],
@@ -3777,6 +3789,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-29T12:57:47.865776+00:00",
+ "last_news_check": "2026-12-29T20:42:58.016660+00:00",
  "welcomed": true
 }
