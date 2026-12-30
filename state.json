@@ -92,7 +92,7 @@
      "p": "47.95"
     }
    },
-   "checked": "2026-12-30T08:41:19.065109+00:00",
+   "checked": "2026-12-30T18:30:43.383264+00:00",
    "status": "OK — watching 13 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -503,7 +503,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2026-12-30T08:41:20.418256+00:00",
+   "checked": "2026-12-30T18:30:44.754098+00:00",
    "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -1046,7 +1046,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-30T08:41:21.877148+00:00",
+   "checked": "2026-12-30T18:30:46.393168+00:00",
    "status": "OK — watching 123 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1317,7 +1317,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-30T08:41:28.953571+00:00",
+   "checked": "2026-12-30T18:30:52.913232+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1840,7 +1840,7 @@
      "p": "119.99"
     },
     "45665741177009": {
-     "a": false,
+     "a": true,
      "p": "4.99"
     },
     "45665741144241": {
@@ -2032,8 +2032,8 @@
      "p": "3049.99"
     }
    },
-   "checked": "2026-12-30T08:41:36.736613+00:00",
-   "status": "OK — watching 28 sealed Pokémon products"
+   "checked": "2026-12-30T18:30:59.884477+00:00",
+   "status": "OK — watching 26 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -2171,21 +2171,13 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-30T08:41:43.468613+00:00",
+   "checked": "2026-12-30T18:31:06.660672+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
  "custom_stores": [],
  "disabled": [],
  "history": [
-  {
-   "kind": "stock",
-   "label": "CONFIRMED",
-   "title": "Pokemon - Sword and Shield - Chilling Reign - 3 Pack Blister - Eevee",
-   "where": "Cardboard Memories",
-   "link": "https://www.cardboardmemories.ca/products/pokemon-sword-and-shield-chilling-reign-3-pack-blister-eevee",
-   "time": "2026-11-11T18:30:41.419370+00:00"
-  },
   {
    "kind": "stock",
    "label": "CONFIRMED",
@@ -3777,6 +3769,14 @@
    "where": "Top Shelf Collection",
    "link": "https://topshelfco.ca/products/re-ment-pokemon-pocket-bonsai-vol-3-blind-boxre-ment-pokemon-pocket-bonsai-vol-3-blind-box-set-of-6-copy",
    "time": "2026-12-30T01:40:54.673327+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon Battle Partners (SV9) Japanese Booster Pack/Box (Pack)",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-battle-partners-japanese-booster-sv9-pack-box",
+   "time": "2026-12-30T18:31:09.177995+00:00"
   }
  ],
  "news_seen": [],
@@ -3793,6 +3793,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-30T08:41:45.007841+00:00",
+ "last_news_check": "2026-12-30T18:31:08.038787+00:00",
  "welcomed": true
 }
