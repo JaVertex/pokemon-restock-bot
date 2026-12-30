@@ -89,11 +89,11 @@
     },
     "73181743546506": {
      "a": true,
-     "p": "49.95"
+     "p": "47.95"
     }
    },
-   "checked": "2026-12-29T20:42:30.037427+00:00",
-   "status": "OK — watching 14 sealed Pokémon products"
+   "checked": "2026-12-30T01:40:27.032025+00:00",
+   "status": "OK — watching 13 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
    "initialized": true,
@@ -276,7 +276,7 @@
     },
     "44382444552372": {
      "a": true,
-     "p": "11.99"
+     "p": "9.99"
     },
     "44153423626420": {
      "a": true,
@@ -428,7 +428,7 @@
     },
     "67628231327924": {
      "a": true,
-     "p": "79.99"
+     "p": "69.99"
     },
     "67634296324276": {
      "a": false,
@@ -497,10 +497,14 @@
     "43982404911284": {
      "a": true,
      "p": "39.99"
+    },
+    "43923113312436": {
+     "a": true,
+     "p": "22.99"
     }
    },
-   "checked": "2026-12-29T20:42:31.412415+00:00",
-   "status": "OK — watching 58 sealed Pokémon products"
+   "checked": "2026-12-30T01:40:28.394282+00:00",
+   "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
    "initialized": true,
@@ -1042,7 +1046,7 @@
      "p": "39.99"
     }
    },
-   "checked": "2026-12-29T20:42:32.893254+00:00",
+   "checked": "2026-12-30T01:40:29.938542+00:00",
    "status": "OK — watching 123 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1313,7 +1317,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2026-12-29T20:42:40.365522+00:00",
+   "checked": "2026-12-30T01:40:37.455318+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1880,7 +1884,7 @@
      "p": "69.99"
     },
     "48373542617265": {
-     "a": true,
+     "a": false,
      "p": "4.99"
     },
     "48374531260593": {
@@ -2028,7 +2032,7 @@
      "p": "3049.99"
     }
    },
-   "checked": "2026-12-29T20:42:49.843353+00:00",
+   "checked": "2026-12-30T01:40:45.429936+00:00",
    "status": "OK — watching 28 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
@@ -2167,21 +2171,13 @@
      "p": "149.99"
     }
    },
-   "checked": "2026-12-29T20:42:56.603035+00:00",
+   "checked": "2026-12-30T01:40:52.149543+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
  "custom_stores": [],
  "disabled": [],
  "history": [
-  {
-   "kind": "stock",
-   "label": "CONFIRMED",
-   "title": "Pokemon - Sword and Shield - Chilling Reign - 3 Pack Blister - Snorlax",
-   "where": "Cardboard Memories",
-   "link": "https://www.cardboardmemories.ca/products/pokemon-sword-and-shield-chilling-reign-3-pack-blister-snorlax",
-   "time": "2026-11-11T18:30:40.513367+00:00"
-  },
   {
    "kind": "stock",
    "label": "CONFIRMED",
@@ -3773,6 +3769,14 @@
    "where": "Hobbiesville (Toronto & Ottawa)",
    "link": "https://hobbiesville.com/products/pokemon-mega-evolution-flowing-fists-build-and-battle-kit-pre-order",
    "time": "2026-12-29T20:42:59.833138+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Re-Ment - Pokemon Pocket Bonsai Vol. 3 - Blind Box",
+   "where": "Top Shelf Collection",
+   "link": "https://topshelfco.ca/products/re-ment-pokemon-pocket-bonsai-vol-3-blind-boxre-ment-pokemon-pocket-bonsai-vol-3-blind-box-set-of-6-copy",
+   "time": "2026-12-30T01:40:54.673327+00:00"
   }
  ],
  "news_seen": [],
@@ -3789,6 +3793,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2026-12-29T20:42:58.016660+00:00",
+ "last_news_check": "2026-12-30T01:40:53.554746+00:00",
  "welcomed": true
 }
