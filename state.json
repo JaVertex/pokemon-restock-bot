@@ -45,7 +45,7 @@
     },
     "50365738909834": {
      "a": false,
-     "p": "75.95"
+     "p": "79.95"
     },
     "72783616147594": {
      "a": false,
@@ -61,7 +61,7 @@
     },
     "72825579307146": {
      "a": false,
-     "p": "64.95"
+     "p": "79.95"
     },
     "72838740050058": {
      "a": true,
@@ -96,7 +96,7 @@
      "p": "99.95"
     }
    },
-   "checked": "2027-01-01T12:35:56.535111+00:00",
+   "checked": "2027-01-01T20:29:33.216504+00:00",
    "status": "OK — watching 14 sealed Pokémon products"
   },
   "https://topshelfco.ca": {
@@ -507,7 +507,7 @@
      "p": "22.99"
     }
    },
-   "checked": "2027-01-01T12:35:57.810045+00:00",
+   "checked": "2027-01-01T20:29:34.477342+00:00",
    "status": "OK — watching 57 sealed Pokémon products"
   },
   "https://www.cardboardmemories.ca": {
@@ -1050,7 +1050,7 @@
      "p": "49.99"
     }
    },
-   "checked": "2027-01-01T12:35:59.400181+00:00",
+   "checked": "2027-01-01T20:29:36.165461+00:00",
    "status": "OK — watching 121 sealed Pokémon products"
   },
   "https://abyssgamestore.ca": {
@@ -1321,7 +1321,7 @@
      "p": "29.99"
     }
    },
-   "checked": "2027-01-01T12:36:06.215577+00:00",
+   "checked": "2027-01-01T20:29:43.314368+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   },
   "https://pastimesports.ca": {
@@ -1804,7 +1804,7 @@
      "p": "2799.99"
     },
     "48204624363697": {
-     "a": false,
+     "a": true,
      "p": "89.99"
     },
     "46727917764785": {
@@ -2036,8 +2036,8 @@
      "p": "3049.99"
     }
    },
-   "checked": "2027-01-01T12:36:14.575738+00:00",
-   "status": "OK — watching 26 sealed Pokémon products"
+   "checked": "2027-01-01T20:29:50.153173+00:00",
+   "status": "OK — watching 32 sealed Pokémon products"
   },
   "https://gotitemgames.ca": {
    "initialized": true,
@@ -2175,21 +2175,13 @@
      "p": "149.99"
     }
    },
-   "checked": "2027-01-01T12:36:21.172536+00:00",
+   "checked": "2027-01-01T20:29:56.741862+00:00",
    "status": "OK — watching 5 sealed Pokémon products"
   }
  },
  "custom_stores": [],
  "disabled": [],
  "history": [
-  {
-   "kind": "stock",
-   "label": "CONFIRMED",
-   "title": "Holly Box - Pokemon Sleeping Eevee - Blind Box (Set of 9 (Display))",
-   "where": "Top Shelf Collection",
-   "link": "https://topshelfco.ca/products/holly-box-pokemon-sleeping-eevee-blind-box",
-   "time": "2026-11-11T19:36:38.969180+00:00"
-  },
   {
    "kind": "stock",
    "label": "CONFIRMED",
@@ -3781,6 +3773,14 @@
    "where": "Hobbiesville (Toronto & Ottawa)",
    "link": "https://hobbiesville.com/products/pokemon-aura-seeker-japanese-booster-box",
    "time": "2026-12-31T02:59:31.733642+00:00"
+  },
+  {
+   "kind": "stock",
+   "label": "CONFIRMED",
+   "title": "Pokemon 30th Celebration Classic Collection Booster Pack",
+   "where": "Pastime Sports & Games",
+   "link": "https://pastimesports.ca/products/pokemon-30th-celebration-classic-collection-booster-pack",
+   "time": "2027-01-01T20:29:59.253542+00:00"
   }
  ],
  "news_seen": [],
@@ -3797,6 +3797,6 @@
   "PokéBeach (TCG news)": "error: HTTPError"
  },
  "tg_offset": 392576414,
- "last_news_check": "2027-01-01T12:36:22.550048+00:00",
+ "last_news_check": "2027-01-01T20:29:58.021610+00:00",
  "welcomed": true
 }
